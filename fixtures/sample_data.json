@@ -1,0 +1,216 @@
+[
+  {
+    "model": "customers.customer",
+    "pk": 1,
+    "fields": {
+      "full_name": "John Moyo",
+      "email": "john@example.com",
+      "phone": "0771234567",
+      "created_at": "2026-12-01T08:00:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": 2,
+    "fields": {
+      "full_name": "Mary Ndlovu",
+      "email": "mary@example.com",
+      "phone": "0777654321",
+      "created_at": "2026-12-02T08:00:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": 3,
+    "fields": {
+      "full_name": "Peter Dube",
+      "email": "peter@example.com",
+      "phone": "0772345678",
+      "created_at": "2026-12-03T08:00:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": 4,
+    "fields": {
+      "full_name": "Grace Ncube",
+      "email": "grace@example.com",
+      "phone": "0779876543",
+      "created_at": "2026-12-04T08:00:00Z"
+    }
+  },
+  {
+    "model": "customers.recipient",
+    "pk": 1,
+    "fields": {
+      "customer": 1,
+      "full_name": "Peter Moyo",
+      "account_number": "1234567890",
+      "bank_name": "CBZ",
+      "created_at": "2026-12-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "customers.recipient",
+    "pk": 2,
+    "fields": {
+      "customer": 1,
+      "full_name": "Sarah Moyo",
+      "account_number": "1234567891",
+      "bank_name": "FBC",
+      "created_at": "2026-12-01T09:30:00Z"
+    }
+  },
+  {
+    "model": "customers.recipient",
+    "pk": 3,
+    "fields": {
+      "customer": 2,
+      "full_name": "Sarah Ndlovu",
+      "account_number": "0987654321",
+      "bank_name": "Stanbic",
+      "created_at": "2026-12-02T09:00:00Z"
+    }
+  },
+  {
+    "model": "customers.recipient",
+    "pk": 4,
+    "fields": {
+      "customer": 3,
+      "full_name": "James Dube",
+      "account_number": "5678901234",
+      "bank_name": "NMB",
+      "created_at": "2026-12-03T09:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 1,
+    "fields": {
+      "customer": 1,
+      "recipient": 1,
+      "amount": "100.00",
+      "fee": "3.00",
+      "total": "103.00",
+      "status": "PENDING",
+      "created_at": "2026-12-10T06:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 2,
+    "fields": {
+      "customer": 1,
+      "recipient": 2,
+      "amount": "50.00",
+      "fee": "2.00",
+      "total": "52.00",
+      "status": "PAID",
+      "created_at": "2026-12-05T08:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 3,
+    "fields": {
+      "customer": 1,
+      "recipient": 1,
+      "amount": "200.00",
+      "fee": "6.00",
+      "total": "206.00",
+      "status": "FAILED",
+      "created_at": "2026-12-07T08:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 4,
+    "fields": {
+      "customer": 1,
+      "recipient": 2,
+      "amount": "75.00",
+      "fee": "2.25",
+      "total": "77.25",
+      "status": "CANCELLED",
+      "created_at": "2026-12-09T08:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 5,
+    "fields": {
+      "customer": 2,
+      "recipient": 3,
+      "amount": "150.00",
+      "fee": "4.50",
+      "total": "154.50",
+      "status": "PENDING",
+      "created_at": "2026-12-10T08:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 6,
+    "fields": {
+      "customer": 2,
+      "recipient": 3,
+      "amount": "300.00",
+      "fee": "9.00",
+      "total": "309.00",
+      "status": "PAID",
+      "created_at": "2026-12-08T08:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 7,
+    "fields": {
+      "customer": 2,
+      "recipient": 3,
+      "amount": "80.00",
+      "fee": "2.40",
+      "total": "82.40",
+      "status": "FAILED",
+      "created_at": "2026-12-06T08:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 8,
+    "fields": {
+      "customer": 3,
+      "recipient": 4,
+      "amount": "500.00",
+      "fee": "15.00",
+      "total": "515.00",
+      "status": "PENDING",
+      "created_at": "2026-12-10T05:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 9,
+    "fields": {
+      "customer": 3,
+      "recipient": 4,
+      "amount": "250.00",
+      "fee": "7.50",
+      "total": "257.50",
+      "status": "PAID",
+      "created_at": "2026-12-04T08:00:00Z"
+    }
+  },
+  {
+    "model": "transfers.transfer",
+    "pk": 10,
+    "fields": {
+      "customer": 3,
+      "recipient": 4,
+      "amount": "40.00",
+      "fee": "2.00",
+      "total": "42.00",
+      "status": "CANCELLED",
+      "created_at": "2026-12-09T06:00:00Z"
+    }
+  }
+]
