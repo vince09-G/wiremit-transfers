@@ -42,6 +42,87 @@ The application runs at `http://localhost:8000`.
 
 | GET | `/customers/{id}/transfers/` | List customer transfers |
 
+## API Usage
+
+### 1. Create a Transfer
+
+**Endpoint:** `POST /transfers/`
+
+Send the following JSON request:
+
+```json
+{
+    "customerId": 1,
+    "recipientId": 1,
+    "amount": "100.00"
+}
+```
+
+| Field | Type | Description |
+|---|---|---|
+| `customerId` | Integer | ID of the customer sending the transfer |
+| `recipientId` | Integer | ID of the recipient receiving the transfer |
+| `amount` | Decimal | Transfer amount in USD (minimum $10, maximum $1,000) |
+
+The recipient must belong to the specified customer.
+
+The API calculates the fee and total amount automatically and creates the transfer with a `PENDING` status.
+
+### 2. Retrieve a Transfer
+
+**Endpoint:** `GET /transfers/{id}/`
+
+Example:
+
+```text
+GET /transfers/1/
+```
+
+Replace `{id}` with the transfer ID.
+
+### 3. Cancel a Transfer
+
+**Endpoint:** `PATCH /transfers/{id}/cancel/`
+
+Example:
+
+```text
+PATCH /transfers/1/cancel/
+```
+
+No request body is required. Only transfers with a `PENDING` status can be cancelled.
+
+### 4. List Customer Transfers
+
+**Endpoint:** `GET /customers/{id}/transfers/`
+
+Example:
+
+```text
+GET /customers/1/transfers/
+```
+
+To filter by status:
+
+```text
+GET /customers/1/transfers/?status=PENDING
+```
+
+Supported statuses are `PENDING`, `PAID`, `FAILED` and `CANCELLED`.
+
+### 5. Check API Health
+
+**Endpoint:** `GET /health/`
+
+Returns the API status and checks database connectivity.
+
+Example response:
+
+```json
+{
+    "status": "ok"
+}
+```
 ## Transfer Fees
 
 A 3% fee applies, with a minimum fee of $2.00.
