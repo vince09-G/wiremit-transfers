@@ -8,6 +8,14 @@ A Django REST API for managing money transfers.
 - PostgreSQL
 - Docker and Docker Compose
 
+## Area of Focus and Reason
+
+**Chosen area: Backend Development**
+
+I chose to focus on backend development because I am interested in building server-side applications and working with databases and APIs. This project gave me an opportunity to apply my Django and Django REST Framework skills by developing transfer management endpoints, implementing business logic for fee calculation, validating requests and managing database operations.
+
+I also wanted to strengthen my understanding of backend development practices through automated testing, PostgreSQL and Docker.
+
 ## Getting Started
 
 1. Clone the repository.
@@ -23,10 +31,15 @@ The application runs at `http://localhost:8000`.
 ## API Endpoints
 
 | Method | Endpoint | Description |
+
 | GET | `/health/` | Check API and database |
+
 | POST | `/transfers/` | Create a transfer |
+
 | GET | `/transfers/{id}/` | Retrieve a transfer |
+
 | PATCH | `/transfers/{id}/cancel/` | Cancel a pending transfer |
+
 | GET | `/customers/{id}/transfers/` | List customer transfers |
 
 ## Transfer Fees
